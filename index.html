@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Moura Forge | Fullstack & Front-end Craftsmanship</title>
+  <meta name="description" content="Moura Forge - Soluções digitais forjadas com foco em front-end moderno, APIs e bancos de dados." />
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="bg-masterpiece"></div>
+<canvas id="webglCanvas"></canvas>
+
+<div class="container">
+  <header>
+    <div class="logo">Moura<span>Forge</span></div>
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#tecnologias">Tech Stack</a>
+      <a href="#contato">Contato</a>
+      <span class="toggle" id="themeToggleBtn"><i class="fas fa-moon"></i> <span id="themeText">Tema</span></span>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Forjando interfaces <span class="highlight">modernas</span> & APIs poderosas</h1>
+      <p>Desenvolvimento front-end de alto nível, back-end enxuto e bancos de dados eficientes. Código limpo, design pensado para crescer.</p>
+      <div class="cta-group">
+        <button class="btn btn-primary" id="scrollToContact"><i class="fas fa-rocket"></i> Iniciar Projeto</button>
+        <button class="btn btn-outline" id="exploreTech"><i class="fas fa-code"></i> Explorar Stack</button>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span>5+</span><br>Anos criando</div>
+        <div class="stat"><span>30+</span><br>Projetos entregues</div>
+        <div class="stat"><span>100%</span><br>Foco em qualidade</div>
+      </div>
+    </div>
+    <div class="glass-card" style="text-align: center;">
+      <i class="fas fa-fire" style="font-size: 3rem; color: var(--accent);"></i>
+      <h3 style="margin: 1rem 0;">Código como arte</h3>
+      <p>Performance, UX e arquitetura sustentável. Da ideia ao deploy, cada detalhe é forjado sob medida.</p>
+    </div>
+  </section>
+
+  <section id="sobre">
+    <h2 class="section-title">Sobre a Forja</h2>
+    <div class="glass-card">
+      <p style="font-size: 1.1rem;">A Moura Forge é um estúdio de criação digital com foco em front-end moderno, APIs bem estruturadas e bancos de dados relacionais e não relacionais. Entregamos soluções elegantes, escaláveis e que impressionam pela fluidez. Aqui, tecnologia e design se unem para transformar ideias em produtos reais.</p>
+    </div>
+  </section>
+
+  <section id="servicos">
+    <h2 class="section-title">O que forjamos</h2>
+    <div class="grid-3cols">
+      <div class="glass-card"><i class="fas fa-laptop-code service-icon"></i><h3>Front-end & SPAs</h3><p>React, Next.js, interfaces reativas e performáticas com foco em experiência do usuário.</p></div>
+      <div class="glass-card"><i class="fas fa-cloud-upload-alt service-icon"></i><h3>APIs & Integrações</h3><p>Construção de APIs RESTful, GraphQL, integração com serviços e back-end sob medida (Node.js).</p></div>
+      <div class="glass-card"><i class="fas fa-database service-icon"></i><h3>Bancos de Dados</h3><p>Modelagem e otimização: PostgreSQL, MySQL, MongoDB, Firebase. Dados que funcionam.</p></div>
+      <div class="glass-card"><i class="fas fa-chart-line service-icon"></i><h3>Landing Pages de Impacto</h3><p>Páginas otimizadas para SEO e conversão, com design moderno e alta velocidade.</p></div>
+      <div class="glass-card"><i class="fas fa-sync-alt service-icon"></i><h3>Manutenção & Evolução</h3><p>Acompanhamento contínuo, novas features, segurança e performance sempre em dia.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title">Diferenciais</h2>
+    <div class="glass-card">
+      <div class="differentials-list">
+        <div class="diff-item"><i class="fas fa-gem"></i> Arquitetura limpa e sustentável</div>
+        <div class="diff-item"><i class="fas fa-tachometer-alt"></i> Performance e SEO</div>
+        <div class="diff-item"><i class="fas fa-palette"></i> UI/UX refinado</div>
+        <div class="diff-item"><i class="fas fa-shield-alt"></i> Código seguro e testado</div>
+        <div class="diff-item"><i class="fas fa-comments"></i> Comunicação direta</div>
+        <div class="diff-item"><i class="fas fa-seedling"></i> Projetos preparados para crescer</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tecnologias">
+    <h2 class="section-title">Stack & Ferramentas</h2>
+    <div class="glass-card">
+      <p style="margin-bottom: 1rem;"><strong>As tecnologias que usamos para criar soluções robustas e modernas:</strong></p>
+      <div class="tech-stack" id="techContainer"></div>
+      <div style="margin-top: 1.8rem;">
+        <i class="fas fa-database"></i> <strong>Bancos:</strong> PostgreSQL, MySQL, MongoDB &nbsp;&nbsp;|&nbsp;
+        <i class="fas fa-plug"></i> <strong>APIs:</strong> REST, GraphQL, WebSockets &nbsp;&nbsp;|&nbsp;
+        <i class="fab fa-git-alt"></i> <strong>Versionamento:</strong> Git, GitHub, GitFlow
+      </div>
+    </div>
+  </section>
+
+  <section id="contato">
+    <h2 class="section-title">Vamos forjar seu projeto?</h2>
+    <form id="contactForm" class="glass-card">
+      <label>Qual sua necessidade?</label>
+      <select id="projectStage" required>
+        <option value="idea">💡 Tenho uma ideia nova</option>
+        <option value="existing">⚙️ Já possuo um sistema e quero evoluir</option>
+        <option value="consult">🎯 Consultoria / planejamento</option>
+      </select>
+      <input type="text" id="userName" placeholder="Seu nome" required />
+      <input type="email" id="userEmail" placeholder="Seu melhor e-mail" required />
+      <textarea id="projectDesc" rows="4" placeholder="Conte sobre seu projeto, desafios ou expectativas..."></textarea>
+      <button type="submit" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Solicitar orçamento</button>
+      <div id="formFeedback" style="margin-top: 1rem; font-size: 0.9rem; text-align: center;"></div>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2026 Moura Forge — Fullstack & Front-end Solutions | <i class="fas fa-fire"></i> Forjado com paixão por tecnologia</p>
+  </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
